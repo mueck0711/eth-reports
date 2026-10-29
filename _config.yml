@@ -1,0 +1,6 @@
+title: Ethereum Daily Market Report
+lang: ja
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
