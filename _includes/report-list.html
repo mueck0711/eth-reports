@@ -1,0 +1,11 @@
+{% comment %} 日次レポートの一覧。include.limit で件数を絞る。元データは _data/reports.json（新しい順）。 {% endcomment %}
+{% assign reports = site.data.reports %}
+{% if reports and reports.size > 0 %}
+<ol>
+{% for r in reports limit: include.limit %}
+<li><time datetime="{{ r.date }}">{{ r.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ '/reports/' | append: r.date | append: '/' | relative_url }}">{{ r.title }}</a></li>
+{% endfor %}
+</ol>
+{% else %}
+<p class="empty">まだ公開したレポートはありません。</p>
+{% endif %}

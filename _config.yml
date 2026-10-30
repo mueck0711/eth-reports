@@ -1,5 +1,23 @@
 title: Ethereum Daily Market Report
+description: Ethereum の日次マーケットレポートと、アップデートなど固有の材料の解説記事。
 lang: ja
+# github.io のプロジェクトページは /eth-reports/ の下に出る。独自ドメインにしたら "" にする。
+baseurl: /eth-reports
+
+# 解説記事。_articles/<slug>.md が /articles/<slug>/ になる。
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+
+defaults:
+  - scope:
+      type: articles
+    values:
+      layout: article
+
+# 日次レポート（reports/<日付>/index.html）は front matter の無い完成品の HTML なので、
+# Jekyll は変換せずそのまま配信する。
 exclude:
   - README.md
   - Gemfile

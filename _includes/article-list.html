@@ -1,0 +1,11 @@
+{% comment %} 解説記事の一覧（新しい順）。include.limit で件数を絞る。 {% endcomment %}
+{% assign articles = site.articles | sort: 'date' | reverse %}
+{% if articles.size > 0 %}
+<ol>
+{% for a in articles limit: include.limit %}
+<li><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ a.url | relative_url }}">{{ a.title }}</a></li>
+{% endfor %}
+</ol>
+{% else %}
+<p class="empty">まだ公開した記事はありません。</p>
+{% endif %}

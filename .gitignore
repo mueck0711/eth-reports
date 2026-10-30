@@ -1,5 +1,6 @@
-# 許可リスト式: 公開してよい拡張子だけを入れる（notes と同じ思想）。
+# 許可リスト式: 公開してよいものだけを入れる（notes と同じ思想）。
 # .env / .DS_Store / スクリプト / データは構造的に公開側へ入らない。
+# 日次レポートの材料（facts.json・prompt.txt・texts.raw）もここで止まる。
 *
 !*/
 !*.md
@@ -7,6 +8,17 @@
 !.gitignore
 !_config.yml
 
-# ローカルビルドの成果物。上の !*.md / !*.png が _site/ の中身まで拾うため打ち消す。
+# サイトの枠。*.html を全面許可すると、どこの .html でも公開側へ入ってしまうのでパスで開ける。
+!index.html
+!reports/index.html
+!reports/*/index.html
+!articles/index.html
+!_layouts/*.html
+!_includes/*.html
+!assets/css/*.css
+# レポート一覧の元データ（日付・タイトル・要約だけ）。
+!_data/*.json
+
+# ローカルビルドの成果物。上の許可が _site/ の中身まで拾うため打ち消す。
 _site/
 .jekyll-cache/

@@ -1,0 +1,29 @@
+---
+layout: base
+---
+{% assign latest = site.data.reports | first %}
+{% if latest %}
+<section class="latest">
+<div class="eyebrow">最新の日次レポート · <time datetime="{{ latest.date }}">{{ latest.date | date: '%Y年%-m月%-d日' }}</time></div>
+<a href="{{ '/reports/' | append: latest.date | append: '/' | relative_url }}"><h1>{{ latest.title }}</h1></a>
+{% if latest.summary %}<p>{{ latest.summary }}</p>{% endif %}
+</section>
+{% else %}
+<section class="latest">
+<div class="eyebrow">ETHEREUM DAILY</div>
+<h1>Ethereum の日次マーケットレポート</h1>
+<p>価格がなぜ動いたか、市場参加者がいまどう見ているかを、毎朝データから説明します。準備中です。</p>
+</section>
+{% endif %}
+
+<section class="list">
+<h2>日次レポート</h2>
+{% include report-list.html limit=7 %}
+<a class="more" href="{{ '/reports/' | relative_url }}">すべてのレポート</a>
+</section>
+
+<section class="list">
+<h2>解説記事</h2>
+{% include article-list.html limit=5 %}
+<a class="more" href="{{ '/articles/' | relative_url }}">すべての記事</a>
+</section>
