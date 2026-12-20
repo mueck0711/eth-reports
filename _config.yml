@@ -1,5 +1,6 @@
-title: Ethereum Daily Market Report
-description: Ethereum の日次マーケットレポートと日次ニュース、アップデートなど固有の材料の解説記事。
+title: Ethereum Daily
+tagline: イーサリアム市場観測
+description: イーサリアムの価格がなぜ動いたかを、毎朝データから説明します。日次レポートとニュース、解説記事。
 lang: ja
 # github.io のプロジェクトページは /eth-reports/ の下に出る。独自ドメインにしたら "" にする。
 baseurl: /eth-reports
