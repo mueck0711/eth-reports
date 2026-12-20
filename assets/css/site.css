@@ -1,52 +1,71 @@
 /* サイトの枠（トップ・一覧・解説記事）。日次レポートは自分の CSS を埋め込んでいて、これを読まない。
    トークンの値はレポートと揃える（正本の置き場は非公開側の設計メモ）。 */
 :root {
-  --paper: #f5f6f8; --ink: #1d2230; --muted: #646b7d; --rule: #d9dce4; --soft: #e9ebf0;
-  --accent: #4a56a6;
-  --f-display: "Zen Old Mincho", "Hiragino Mincho ProN", serif;
-  --f-body: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
-  --f-data: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --paper: #ffffff; --ink: #23235b; --muted: #61648f; --rule: #dfe1f4; --soft: #f1f2fd;
+  --accent: #5a48c8; --sky: #e4e8fd;
+  /* 八面体の6つの面。光の当たる上が淡く、下ほど濃い */
+  --f1: #c9c0fb; --f2: #a9cdf8; --f3: #f3bfdc; --f4: #a8a4f0; --f5: #a5e3dc; --f6: #8f9bea;
+  --f-body: "LINE Seed JP", "Hiragino Sans", "Noto Sans JP", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #14171f; --ink: #e4e7ee; --muted: #9399a8; --rule: #2c313d; --soft: #1d212b;
-    --accent: #8f9ae0; color-scheme: dark;
+    --paper: #20204f; --ink: #eef0ff; --muted: #b3b6e0; --rule: #3b3c78; --soft: #2a2a62;
+    --accent: #b9b0ff; --sky: #2b2b68;
+    --f1: #6a63b8; --f2: #4c6fb0; --f3: #8a5a9e; --f4: #4a4c9c; --f5: #3f7f94; --f6: #574aa0; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #14171f; --ink: #e4e7ee; --muted: #9399a8; --rule: #2c313d; --soft: #1d212b;
-  --accent: #8f9ae0; color-scheme: dark;
+    --paper: #20204f; --ink: #eef0ff; --muted: #b3b6e0; --rule: #3b3c78; --soft: #2a2a62;
+    --accent: #b9b0ff; --sky: #2b2b68;
+    --f1: #6a63b8; --f2: #4c6fb0; --f3: #8a5a9e; --f4: #4a4c9c; --f5: #3f7f94; --f6: #574aa0; color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.85; }
+body { margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.9; }
 a { color: var(--accent); }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 
-.site-head { border-bottom: 1px solid var(--rule); }
-.site-head .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding-block: 16px; }
-.site-name { font-family: var(--f-data); font-size: 13px; letter-spacing: .08em; color: var(--ink); text-decoration: none; }
+.site-head { background: var(--sky); }
+.site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 16px; }
+.site-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 16px; color: var(--ink); text-decoration: none; }
+.mark { height: 24px; width: auto; }
 .site-nav { display: flex; gap: 20px; font-size: 14px; }
-.site-nav a { color: var(--muted); text-decoration: none; }
-.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
+.site-nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--accent); }
 
-main.wrap { padding-block: 32px 72px; display: grid; gap: 40px; }
-h1 { font-family: var(--f-display); font-size: clamp(22px, 4.6vw, 30px); line-height: 1.45; margin: 0; text-wrap: balance; }
-h2 { font-size: 18px; margin: 0; }
-.eyebrow { font-family: var(--f-data); font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+main.wrap { padding-block: 0 72px; display: grid; gap: 40px; }
+h1 { font-weight: 800; font-size: clamp(24px, 5vw, 32px); line-height: 1.45; margin: 0; text-wrap: balance; }
+h2 { font-size: 20px; font-weight: 800; margin: 0; }
+.eyebrow { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .lede { color: var(--muted); font-size: 14px; margin: 0; }
 
+/* ページの見出し。幅いっぱいの淡い帯に八面体を1つ置く。飾りはここだけにする */
+.masthead { position: relative; display: grid; align-content: center; gap: 10px; min-height: 220px;
+  margin-inline: calc(50% - 50vw); padding: 28px calc(50vw - 50%) 36px; background: var(--sky); overflow: hidden; }
+.masthead > :not(.diamond) { position: relative; max-width: 688px; padding-right: 150px; }
+.diamond { position: absolute; right: max(16px, calc(50% - 344px)); top: 50%; height: 190px; width: auto; transform: translateY(-50%); }
+.f1 { fill: var(--f1); } .f2 { fill: var(--f2); } .f3 { fill: var(--f3); }
+.f4 { fill: var(--f4); } .f5 { fill: var(--f5); } .f6 { fill: var(--f6); }
+@media (max-width: 560px) {
+  .masthead { min-height: 150px; padding-block: 16px 28px; }
+  .masthead > :not(.diamond) { padding-right: 84px; }
+  .diamond { height: 124px; }
+}
+
+/* 日付の後ろでだけ折り返す。行頭の【 の空きは詰める */
+.news h1 { word-break: keep-all; text-indent: -.5em; }
+
 /* 最新号 */
-.latest { display: grid; gap: 8px; padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
 .latest a { color: var(--ink); text-decoration: none; }
 .latest a:hover h1 { color: var(--accent); }
-.latest p { margin: 0; max-width: 40em; }
+.latest p { margin: 0; font-size: 15px; }
 
 /* 一覧（レポート・記事で共通） */
 .list { display: grid; gap: 12px; }
 .list ol { list-style: none; margin: 0; padding: 0; display: grid; }
-.list li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding-block: 10px; border-bottom: 1px solid var(--rule); }
-.list li time { font-family: var(--f-data); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.list li { display: grid; grid-template-columns: 8em 1fr; gap: 12px; padding-block: 12px; border-bottom: 1px solid var(--rule); }
+.list li time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
 .list li a { color: var(--ink); text-decoration: none; min-width: 0; }
 .list li a:hover { color: var(--accent); }
 .list .more { font-size: 14px; }
@@ -55,9 +74,10 @@ h2 { font-size: 18px; margin: 0; }
 
 /* 解説記事 */
 .article { display: grid; gap: 16px; }
-.article header { display: grid; gap: 10px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+.article header { margin-bottom: 8px; }
 .article .body { max-width: 40em; }
-.article .body h2 { font-size: 20px; margin: 2em 0 .5em; }
+.article .body h2 { font-size: 20px; line-height: 1.6; margin: 2.2em 0 .5em; }
+.article .body h2:first-child { margin-top: .6em; }
 .article .body h3 { font-size: 16px; color: var(--accent); margin: 1.6em 0 .4em; }
 .article .body p, .article .body ul, .article .body ol { margin: 0 0 1em; }
 .article .body table { border-collapse: collapse; font-variant-numeric: tabular-nums; display: block; overflow-x: auto; }
@@ -65,5 +85,5 @@ h2 { font-size: 18px; margin: 0; }
 .article .body blockquote { margin: 0 0 1em; padding-left: 1em; border-left: 3px solid var(--rule); color: var(--muted); }
 .article .body img { max-width: 100%; height: auto; }
 
-.site-foot { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px; }
+.site-foot { background: var(--soft); color: var(--muted); font-size: 12px; }
 .site-foot .wrap { padding-block: 20px; }

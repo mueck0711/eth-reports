@@ -1,20 +1,29 @@
 title: Ethereum Daily Market Report
-description: Ethereum の日次マーケットレポートと、アップデートなど固有の材料の解説記事。
+description: Ethereum の日次マーケットレポートと日次ニュース、アップデートなど固有の材料の解説記事。
 lang: ja
 # github.io のプロジェクトページは /eth-reports/ の下に出る。独自ドメインにしたら "" にする。
 baseurl: /eth-reports
+# 日付を日本時間で扱う。既定の UTC だと、日本の 0 時の記事が前日の日付で表示される。
+timezone: Asia/Tokyo
 
-# 解説記事。_articles/<slug>.md が /articles/<slug>/ になる。
+# 解説記事は _articles/<slug>.md → /articles/<slug>/、ニュースは _news/<日付>.md → /news/<日付>/。
 collections:
   articles:
     output: true
     permalink: /articles/:name/
+  news:
+    output: true
+    permalink: /news/:name/
 
 defaults:
   - scope:
       type: articles
     values:
       layout: article
+  - scope:
+      type: news
+    values:
+      layout: news
 
 # 日次レポート（reports/<日付>/index.html）は front matter の無い完成品の HTML なので、
 # Jekyll は変換せずそのまま配信する。

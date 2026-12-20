@@ -1,0 +1,11 @@
+{% comment %} 日次ニュースの一覧（新しい順）。題は毎日同じなので、その日の見出し（description）を出す。include.limit で件数を絞る。 {% endcomment %}
+{% assign news = site.news | sort: 'date' | reverse %}
+{% if news.size > 0 %}
+<ol>
+{% for n in news limit: include.limit %}
+<li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ n.url | relative_url }}">{{ n.description | default: n.title | escape }}</a></li>
+{% endfor %}
+</ol>
+{% else %}
+<p class="empty">まだ公開したニュースはありません。</p>
+{% endif %}
