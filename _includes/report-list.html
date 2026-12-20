@@ -3,7 +3,7 @@
 {% if reports and reports.size > 0 %}
 <ol>
 {% for r in reports limit: include.limit %}
-<li><time datetime="{{ r.date }}">{{ r.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ '/reports/' | append: r.date | append: '/' | relative_url }}">{{ r.title }}</a></li>
+<li><time datetime="{{ r.date }}">{{ r.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ '/reports/' | append: r.date | append: '/' | relative_url }}">{{ r.title | escape }}</a></li>
 {% endfor %}
 </ol>
 {% else %}

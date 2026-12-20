@@ -6,8 +6,8 @@ layout: base
 <section class="latest masthead">
 {% include roll.html class='roll' %}
 <div class="eyebrow">{{ site.tagline }}<br>最新の日次レポート · <time datetime="{{ latest.date }}">{{ latest.date | date: '%Y年%-m月%-d日' }}</time></div>
-<a href="{{ '/reports/' | append: latest.date | append: '/' | relative_url }}"><h1>{{ latest.title }}</h1></a>
-{% if latest.summary %}<p>{{ latest.summary }}</p>{% endif %}
+<a href="{{ '/reports/' | append: latest.date | append: '/' | relative_url }}"><h1>{{ latest.title | escape }}</h1></a>
+{% if latest.summary %}<p>{{ latest.summary | escape }}</p>{% endif %}
 </section>
 {% else %}
 <section class="latest masthead">
