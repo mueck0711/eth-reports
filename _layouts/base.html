@@ -16,7 +16,7 @@
 <body>
 <header class="site-head">
 <div class="wrap">
-<a class="site-name" href="{{ '/' | relative_url }}">{% include diamond.html class='mark' %}Ethereum Daily</a>
+<a class="site-name" href="{{ '/' | relative_url }}">{% include roll.html class='mark' %}{{ site.title }}</a>
 <nav class="site-nav" aria-label="サイト">
 <a href="{{ '/reports/' | relative_url }}"{% if page.url == '/reports/' %} aria-current="page"{% endif %}>日次レポート</a>
 <a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>ニュース</a>

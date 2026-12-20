@@ -3,7 +3,7 @@
 :root {
   --paper: #ffffff; --ink: #23235b; --muted: #61648f; --rule: #dfe1f4; --soft: #f1f2fd;
   --accent: #5a48c8; --sky: #e4e8fd;
-  /* 八面体の6つの面。光の当たる上が淡く、下ほど濃い */
+  /* 巻いた紙の層の色 */
   --f1: #c9c0fb; --f2: #a9cdf8; --f3: #f3bfdc; --f4: #a8a4f0; --f5: #a5e3dc; --f6: #8f9bea;
   --f-body: "LINE Seed JP", "Hiragino Sans", "Noto Sans JP", sans-serif;
 }
@@ -28,7 +28,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .site-head { background: var(--sky); }
 .site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 16px; }
 .site-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 16px; color: var(--ink); text-decoration: none; }
-.mark { height: 24px; width: auto; }
+.mark { height: 22px; width: auto; }
 .site-nav { display: flex; gap: 20px; font-size: 14px; }
 .site-nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
 .site-nav a:hover { color: var(--ink); }
@@ -40,21 +40,24 @@ h2 { font-size: 20px; font-weight: 800; margin: 0; }
 .eyebrow { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .lede { color: var(--muted); font-size: 14px; margin: 0; }
 
-/* ページの見出し。幅いっぱいの淡い帯に八面体を1つ置く。飾りはここだけにする */
+/* ページの見出し。幅いっぱいの淡い帯に巻いた紙を1つ置く。飾りはここだけにする */
 .masthead { position: relative; display: grid; align-content: center; gap: 10px; min-height: 220px;
   margin-inline: calc(50% - 50vw); padding: 28px calc(50vw - 50%) 36px; background: var(--sky); overflow: hidden; }
-.masthead > :not(.diamond) { position: relative; max-width: 688px; padding-right: 150px; }
-.diamond { position: absolute; right: max(16px, calc(50% - 344px)); top: 50%; height: 190px; width: auto; transform: translateY(-50%); }
-.f1 { fill: var(--f1); } .f2 { fill: var(--f2); } .f3 { fill: var(--f3); }
+.masthead > :not(.roll) { position: relative; max-width: 688px; padding-right: 174px; }
+.roll { position: absolute; right: max(16px, calc(50% - 344px)); top: 50%; height: 130px; width: auto; transform: translateY(-50%); }
+.f0 { fill: var(--sky); } .f1 { fill: var(--f1); } .f2 { fill: var(--f2); } .f3 { fill: var(--f3); }
 .f4 { fill: var(--f4); } .f5 { fill: var(--f5); } .f6 { fill: var(--f6); }
 @media (max-width: 560px) {
   .masthead { min-height: 150px; padding-block: 16px 28px; }
-  .masthead > :not(.diamond) { padding-right: 84px; }
-  .diamond { height: 124px; }
+  .masthead > :not(.roll) { padding-right: 94px; }
+  .roll { height: 68px; }
 }
 
 /* 日付の後ろでだけ折り返す。行頭の【 の空きは詰める */
 .news h1 { word-break: keep-all; text-indent: -.5em; }
+
+/* 副題。文節でだけ折り返す */
+.tagline { word-break: keep-all; overflow-wrap: anywhere; }
 
 /* 最新号 */
 .latest a { color: var(--ink); text-decoration: none; }

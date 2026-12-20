@@ -1,6 +1,6 @@
-title: Ethereum Daily
-tagline: イーサリアム市場観測
-description: イーサリアムの価格がなぜ動いたかを、毎朝データから説明します。日次レポートとニュース、解説記事。
+title: Rollup Daily
+tagline: イーサリアムの市場とニュースを、毎朝ひとまとめに。
+description: イーサリアムの市場とニュースを、毎朝ひとまとめに。価格がなぜ動いたかを説明する日次レポートと、ニュース、解説記事。
 lang: ja
 # github.io のプロジェクトページは /eth-reports/ の下に出る。独自ドメインにしたら "" にする。
 baseurl: /eth-reports
