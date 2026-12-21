@@ -68,6 +68,10 @@ h2 { font-size: 20px; font-weight: 800; margin: 0; }
 .list li time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
 .list li a { color: var(--ink); text-decoration: none; min-width: 0; }
 .list li a:hover { color: var(--accent); }
+/* ニュースの見出し。1本ずつ行頭に「・」を置き、折り返しは字下げして次の見出しと見分ける */
+.list li .hl { display: block; padding-left: 1em; text-indent: -1em; }
+.list li .hl::before { content: "・"; }
+.list li .hl + .hl { margin-top: 4px; }
 .list .more { font-size: 14px; }
 .empty { color: var(--muted); font-size: 14px; margin: 0; }
 @media (max-width: 480px) { .list li { grid-template-columns: 1fr; gap: 2px; } }

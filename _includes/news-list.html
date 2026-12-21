@@ -1,9 +1,9 @@
-{% comment %} 日次ニュースの一覧（新しい順）。題は毎日同じなので、その日の見出し（description）を出す。include.limit で件数を絞る。 {% endcomment %}
+{% comment %} 日次ニュースの一覧（新しい順）。題は毎日同じなので、その日の見出しを1行に1本ずつ出す（headlines。無い号は description）。include.limit で件数を絞る。 {% endcomment %}
 {% assign news = site.news | sort: 'date' | reverse %}
 {% if news.size > 0 %}
 <ol>
 {% for n in news limit: include.limit %}
-<li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ n.url | relative_url }}">{{ n.description | default: n.title | escape }}</a></li>
+<li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ n.url | relative_url }}">{% if n.headlines %}{% for h in n.headlines %}<span class="hl">{{ h | escape }}</span>{% endfor %}{% else %}{{ n.description | default: n.title | escape }}{% endif %}</a></li>
 {% endfor %}
 </ol>
 {% else %}
