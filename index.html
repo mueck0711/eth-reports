@@ -1,21 +1,11 @@
 ---
 layout: base
 ---
-{% assign latest = site.data.reports | first %}
-{% if latest %}
-<section class="latest masthead">
-{% include roll.html class='roll' %}
-<div class="eyebrow">{{ site.tagline }}<br>最新の日次レポート · <time datetime="{{ latest.date }}">{{ latest.date | date: '%Y年%-m月%-d日' }}</time></div>
-<a href="{{ '/reports/' | append: latest.date | append: '/' | relative_url }}"><h1>{{ latest.title | escape }}</h1></a>
-{% if latest.summary %}<p>{{ latest.summary | escape }}</p>{% endif %}
-</section>
-{% else %}
-<section class="latest masthead">
+<section class="masthead">
 {% include roll.html class='roll' %}
 <h1 class="tagline">イーサリアムの<wbr>市場と<wbr>ニュースを、<wbr>毎朝<wbr>ひとまとめに。</h1>
-<p>価格がなぜ動いたかをデータから説明する日次レポートと、その日のニュースを届けます。準備中です。</p>
+<p class="lede">価格がなぜ動いたかをデータから説明する日次レポートと、その日のニュースを届けます。</p>
 </section>
-{% endif %}
 
 <section class="list">
 <h2>日次レポート</h2>
