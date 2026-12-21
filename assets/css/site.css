@@ -47,7 +47,7 @@ h2 { font-size: 20px; font-weight: 800; margin: 0; }
 .roll { position: absolute; right: max(16px, calc(50% - 344px)); top: 50%; height: 130px; width: auto; transform: translateY(-50%); }
 .f0 { fill: var(--sky); } .f1 { fill: var(--f1); } .f2 { fill: var(--f2); } .f3 { fill: var(--f3); }
 .f4 { fill: var(--f4); } .f5 { fill: var(--f5); } .f6 { fill: var(--f6); }
-/* 巻いた紙を置かない帯（ニュースの各号）。トップや一覧と見分けるため、紙の分の余白も取らない */
+/* 巻いた紙を置かない帯（トップと解説記事の各記事以外）。紙はトップの目印にして、紙の分の余白も取らない */
 .masthead.no-roll > :not(.roll) { padding-right: 0; }
 @media (max-width: 560px) {
   .masthead { min-height: 150px; padding-block: 16px 28px; }
@@ -68,9 +68,8 @@ h2 { font-size: 20px; font-weight: 800; margin: 0; }
 .list li time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
 .list li a { color: var(--ink); text-decoration: none; min-width: 0; }
 .list li a:hover { color: var(--accent); }
-/* ニュースの見出し。1本ずつ行頭に「・」を置き、折り返しは字下げして次の見出しと見分ける */
-.list li .hl { display: block; padding-left: 1em; text-indent: -1em; }
-.list li .hl::before { content: "・"; }
+/* ニュースの見出し。1本ずつ行頭に絵文字を置き、折り返しは本文の列に揃えて次の見出しと見分ける */
+.list li .hl { display: grid; grid-template-columns: 1.6em 1fr; }
 .list li .hl + .hl { margin-top: 4px; }
 .list .more { font-size: 14px; }
 .empty { color: var(--muted); font-size: 14px; margin: 0; }
