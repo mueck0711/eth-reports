@@ -2,8 +2,9 @@
 layout: base
 ---
 <article class="article">
-<header class="masthead">
-{% include roll.html class='roll' %}
+{% comment %} 巻いた紙は解説記事だけ。週次の特集記事（section: weekly）には置かない（2026-12-22・mueck）。 {% endcomment %}
+<header class="masthead{% if page.section == 'weekly' %} no-roll{% endif %}">
+{% unless page.section == 'weekly' %}{% include roll.html class='roll' %}{% endunless %}
 <div class="eyebrow">{% if page.section == 'weekly' %}特集記事{% else %}解説記事{% endif %} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time></div>
 <h1>{{ page.title }}</h1>
 {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}

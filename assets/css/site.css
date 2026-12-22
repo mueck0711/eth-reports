@@ -57,6 +57,9 @@ h2 { font-size: 20px; font-weight: 800; margin: 0; }
 
 /* 日付の後ろでだけ折り返す。行頭の【 の空きは詰める */
 .news h1 { word-break: keep-all; text-indent: -.5em; }
+/* 巻いた紙を置かない記事の見出しは幅が広く、balance だと語の途中で割れる（「ミームコイ／ン」）。句読点で折る。
+ * 狭い画面では句読点までの一続きが1行に収まらず行頭に「、」が来るので、広い画面だけにする。 */
+@media (min-width: 561px) { .article .masthead.no-roll h1 { word-break: keep-all; overflow-wrap: anywhere; } }
 
 /* 副題。文節でだけ折り返す */
 .tagline { word-break: keep-all; overflow-wrap: anywhere; }
