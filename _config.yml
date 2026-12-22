@@ -2,8 +2,9 @@ title: Rollup Daily
 tagline: イーサリアムの市場とニュースを、毎朝ひとまとめに。
 description: イーサリアムの市場とニュースを、毎朝ひとまとめに。価格がなぜ動いたかを説明する日次レポートと、ニュース、解説記事。
 lang: ja
-# github.io のプロジェクトページは /eth-reports/ の下に出る。独自ドメインにしたら "" にする。
-baseurl: /eth-reports
+# 独自ドメイン rollupdaily.com の直下に出す（CNAME ファイル）。旧 mueck0711.github.io/eth-reports/ は GitHub が転送する。
+baseurl: ""
+url: https://rollupdaily.com
 # 日付を日本時間で扱う。既定の UTC だと、日本の 0 時の記事が前日の日付で表示される。
 timezone: Asia/Tokyo
 
