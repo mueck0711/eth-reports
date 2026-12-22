@@ -29,7 +29,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 16px; }
 .site-name { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 16px; color: var(--ink); text-decoration: none; }
 .mark { height: 22px; width: auto; }
-.site-nav { display: flex; gap: 20px; font-size: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; }
+/* 「きのうのイーサリアム」で項目が長くなり、スマホ幅では1行に収まらない。折り返し、間も詰める。 */
+@media (max-width: 480px) { .site-nav { gap: 6px 14px; } }
 .site-nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
 .site-nav a:hover { color: var(--ink); }
 .site-nav a[aria-current="page"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--accent); }
