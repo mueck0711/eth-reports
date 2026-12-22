@@ -1,6 +1,6 @@
 title: Rollup Daily
 tagline: イーサリアムの市場とニュースを、毎朝ひとまとめに。
-description: イーサリアムの市場とニュースを、毎朝ひとまとめに。価格がなぜ動いたかを説明する日次レポートと、ニュース、解説記事。
+description: イーサリアムの市場とニュースを、毎朝ひとまとめに。価格がなぜ動いたかを説明する日次レポートと、きのうのニュース、週1回のステーブルコイン & RWA のまとめ。
 lang: ja
 # 独自ドメイン rollupdaily.com の直下に出す（CNAME ファイル）。旧 mueck0711.github.io/eth-reports/ は GitHub が転送する。
 baseurl: ""
