@@ -16,6 +16,7 @@
 !reports/*/index.html
 !articles/index.html
 !news/index.html
+!stablecoin-rwa/index.html
 !_layouts/*.html
 !_includes/*.html
 !assets/css/*.css

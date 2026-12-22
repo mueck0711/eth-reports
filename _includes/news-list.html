@@ -1,5 +1,6 @@
-{% comment %} 日次ニュースの一覧（新しい順）。題は毎日同じなので、その日の見出しを1行に1本ずつ、絵文字を行頭に置いて出す（headlines。無い号は description）。include.limit で件数を絞る。 {% endcomment %}
-{% assign news = site.news | sort: 'date' | reverse %}
+{% comment %} ニュースの一覧（新しい順）。題は毎回同じなので、その号の見出しを1行に1本ずつ、絵文字を行頭に置いて出す（headlines。無い号は description）。include.limit で件数を絞る。include.collection で週次（stablecoin-rwa）にも使う。 {% endcomment %}
+{% assign col = include.collection | default: 'news' %}
+{% assign news = site[col] | sort: 'date' | reverse %}
 {% if news.size > 0 %}
 <ol>
 {% for n in news limit: include.limit %}

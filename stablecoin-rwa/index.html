@@ -1,0 +1,24 @@
+---
+layout: base
+title: 今週のステーブルコイン & RWA
+description: ステーブルコインと実物資産のトークン化（RWA）について、その週に出た一次情報を毎週月曜に出典つきで1ページへまとめています。
+---
+<header class="masthead no-roll">
+<h1>今週のステーブルコイン &amp; RWA</h1>
+<p class="lede">{{ page.description }}</p>
+</header>
+{% assign features = site.pages | where_exp: 'p', "p.dir == '/stablecoin-rwa/articles/'" | sort: 'date' | reverse %}
+{% if features.size > 0 %}
+<section class="list">
+<h2>特集記事</h2>
+<ol>
+{% for a in features %}
+<li><time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: '%Y年%-m月%-d日' }}</time><a href="{{ a.url | relative_url }}">{{ a.title | escape }}</a></li>
+{% endfor %}
+</ol>
+</section>
+{% endif %}
+<section class="list">
+<h2>各週の号</h2>
+{% include news-list.html collection='stablecoin-rwa' %}
+</section>

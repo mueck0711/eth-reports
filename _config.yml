@@ -9,6 +9,8 @@ url: https://rollupdaily.com
 timezone: Asia/Tokyo
 
 # 解説記事は _articles/<slug>.md → /articles/<slug>/、ニュースは _news/<日付>.md → /news/<日付>/。
+# 週次の「今週のステーブルコイン & RWA」は _stablecoin-rwa/<日付>.md → /stablecoin-rwa/<日付>/
+# （生成元は crypto-news。2026-12-28 号から。12/21 号までは notes から写した既刊）。
 collections:
   articles:
     output: true
@@ -16,6 +18,9 @@ collections:
   news:
     output: true
     permalink: /news/:name/
+  stablecoin-rwa:
+    output: true
+    permalink: /stablecoin-rwa/:name/
 
 defaults:
   - scope:
@@ -26,6 +31,16 @@ defaults:
       type: news
     values:
       layout: news
+  - scope:
+      type: stablecoin-rwa
+    values:
+      layout: weekly
+  # 週次の特集記事（stablecoin-rwa/articles/<slug>.md → .html。notes 時代と同じ URL の形）。
+  - scope:
+      path: stablecoin-rwa/articles
+    values:
+      layout: article
+      section: weekly
 
 # 日次レポート（reports/<日付>/index.html）は front matter の無い完成品の HTML なので、
 # Jekyll は変換せずそのまま配信する。

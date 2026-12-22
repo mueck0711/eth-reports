@@ -20,6 +20,12 @@ layout: base
 </section>
 
 <section class="list">
+<h2>今週のステーブルコイン &amp; RWA</h2>
+{% include news-list.html collection='stablecoin-rwa' limit=1 %}
+<a class="more" href="{{ '/stablecoin-rwa/' | relative_url }}">すべての号</a>
+</section>
+
+<section class="list">
 <h2>解説記事</h2>
 {% include article-list.html limit=5 %}
 <a class="more" href="{{ '/articles/' | relative_url }}">すべての記事</a>

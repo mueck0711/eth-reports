@@ -6,9 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% if page.title %}{{ page.title | escape }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}</title>
 <meta name="description" content="{{ page.description | default: site.description | strip_html | strip_newlines | truncate: 160 | escape }}">
+{% comment %} 週次の各号は og タグを出さない。X の投稿の下に既定画像のカードを出さないため（notes 時代からの判断。生成元 crypto-news の adr/0016）。 {% endcomment %}
+{% unless page.collection == 'stablecoin-rwa' %}
 <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}">
 <meta property="og:description" content="{{ page.description | default: site.description | strip_html | strip_newlines | truncate: 160 | escape }}">
-<meta property="og:type" content="{% if page.collection == 'articles' or page.collection == 'news' %}article{% else %}website{% endif %}">
+<meta property="og:type" content="{% if page.collection == 'articles' or page.collection == 'news' or page.collection == 'stablecoin-rwa' or page.section == 'weekly' %}article{% else %}website{% endif %}">
+{% endunless %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
@@ -20,7 +23,8 @@
 <nav class="site-nav" aria-label="サイト">
 <a href="{{ '/reports/' | relative_url }}"{% if page.url == '/reports/' %} aria-current="page"{% endif %}>日次レポート</a>
 <a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>ニュース</a>
-<a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' %} aria-current="page"{% endif %}>解説記事</a>
+<a href="{{ '/stablecoin-rwa/' | relative_url }}"{% if page.url contains '/stablecoin-rwa/' %} aria-current="page"{% endif %}>SC &amp; RWA</a>
+<a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' and page.section != 'weekly' %} aria-current="page"{% endif %}>解説記事</a>
 </nav>
 </div>
 </header>
@@ -28,7 +32,7 @@
 {{ content }}
 </main>
 <footer class="site-foot">
-<div class="wrap">{% if page.url contains '/news/' %}見出しと概要は、各出典をもとに自動で作成しています。正確な内容は出典をご確認ください。{% else %}データは Binance・Coinbase・Farside・Deribit・validatorqueue.com から自動で取得しています。売買の推奨ではありません。{% endif %}</div>
+<div class="wrap">{% if page.url contains '/news/' or page.collection == 'stablecoin-rwa' %}見出しと概要は、各出典をもとに自動で作成しています。正確な内容は出典をご確認ください。{% else %}データは Binance・Coinbase・Farside・Deribit・validatorqueue.com から自動で取得しています。売買の推奨ではありません。{% endif %}</div>
 </footer>
 </body>
 </html>
