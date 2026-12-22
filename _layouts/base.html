@@ -24,7 +24,9 @@
 <a href="{{ '/reports/' | relative_url }}"{% if page.url == '/reports/' %} aria-current="page"{% endif %}>日次レポート</a>
 <a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>きのうのイーサリアム</a>
 <a href="{{ '/stablecoin-rwa/' | relative_url }}"{% if page.url contains '/stablecoin-rwa/' %} aria-current="page"{% endif %}>SC &amp; RWA</a>
+{% comment %} 解説記事は掲載予定が無いあいだメニューから外している（2026-12-22・mueck）。ページ /articles/ は残す。戻すときは次の1行:
 <a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' and page.section != 'weekly' %} aria-current="page"{% endif %}>解説記事</a>
+{% endcomment %}
 </nav>
 </div>
 </header>
