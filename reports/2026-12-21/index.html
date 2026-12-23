@@ -58,8 +58,13 @@ p { margin: 0; }
 .pending { font-size: 13px; color: var(--muted); background: var(--soft); padding: 10px 14px; border-radius: 4px; }
 .tbl { overflow-x: auto; }
 table { border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 60%; }
-th, td { text-align: right; padding: 3px 12px 3px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th, td { text-align: right; padding: 3px 12px 3px 0; border-bottom: 1px solid var(--rule); }
 th:first-child, td:first-child { text-align: left; }
+.text th, .text td { text-align: left; vertical-align: top; line-height: 1.6; padding-block: 6px; }
+.text th:first-child, .text td:first-child { width: 5em; }  /* 「（米国時間）」が付いた日付は2行に折る */
+.text td:not(:first-child) { overflow-wrap: anywhere; }
+th, td { word-break: auto-phrase; }  /* 文節で折る（未対応のブラウザは無視する） */
+@media (max-width: 560px) { table { font-size: 14px; } th, td { padding-right: 8px; } }
 th { font-weight: 400; }
 figure.chart { margin: 0; }
 figure.chart svg { width: 100%; height: auto; display: block; }
@@ -170,7 +175,7 @@ footer { padding-top: 20px; font-size: 12px; color: var(--muted); }
 
 <section>
 <h2>4. 価格に影響しうる直近のイベント</h2>
-<div class="tbl"><table><thead><tr><th>日付</th><th>イベント</th><th>何に効くか</th></tr></thead><tbody><tr><td>12月23日</td><td>米国の個人消費支出（PCE）物価指数（11月分）</td><td>アメリカの中央銀行が重視する物価の指標。金融政策の判断材料として、ビットコインと ETH の両方に効きうる</td></tr><tr><td>12月25日</td><td>Deribit の ETH オプション満期（建玉が最大の満期）</td><td>コールが多く集まった満期で、持ち高の入れ替えが起きる日</td></tr></tbody></table></div>
+<div class="tbl"><table class="text"><thead><tr><th>日付</th><th>イベント</th><th>何に効くか</th></tr></thead><tbody><tr><td>12月23日</td><td>米国の個人消費支出（PCE）物価指数（11月分）</td><td>アメリカの中央銀行が重視する物価の指標。金融政策の判断材料として、ビットコインと ETH の両方に効きうる</td></tr><tr><td>12月25日</td><td>Deribit の ETH オプション満期（建玉が最大の満期）</td><td>コールが多く集まった満期で、持ち高の入れ替えが起きる日</td></tr></tbody></table></div>
 </section>
 
 <section>

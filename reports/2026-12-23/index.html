@@ -58,8 +58,13 @@ p { margin: 0; }
 .pending { font-size: 13px; color: var(--muted); background: var(--soft); padding: 10px 14px; border-radius: 4px; }
 .tbl { overflow-x: auto; }
 table { border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 60%; }
-th, td { text-align: right; padding: 3px 12px 3px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th, td { text-align: right; padding: 3px 12px 3px 0; border-bottom: 1px solid var(--rule); }
 th:first-child, td:first-child { text-align: left; }
+.text th, .text td { text-align: left; vertical-align: top; line-height: 1.6; padding-block: 6px; }
+.text th:first-child, .text td:first-child { width: 5em; }  /* 「（米国時間）」が付いた日付は2行に折る */
+.text td:not(:first-child) { overflow-wrap: anywhere; }
+th, td { word-break: auto-phrase; }  /* 文節で折る（未対応のブラウザは無視する） */
+@media (max-width: 560px) { table { font-size: 14px; } th, td { padding-right: 8px; } }
 th { font-weight: 400; }
 figure.chart { margin: 0; }
 figure.chart svg { width: 100%; height: auto; display: block; }
@@ -170,7 +175,7 @@ footer { padding-top: 20px; font-size: 12px; color: var(--muted); }
 
 <section>
 <h2>4. 価格に影響しうる直近のイベント</h2>
-<div class="tbl"><table><thead><tr><th>日付</th><th>イベント</th><th>何に効くか</th></tr></thead><tbody><tr><td>12月23日</td><td>米 GDP（7〜9月期の確報値）と個人所得・支出（11月分、物価指数を含む）</td><td>物価の伸びが、アメリカの金利の見通しを通じて ETH とビットコインの価格に効く</td></tr><tr><td>12月25日</td><td>Deribit の ETH オプション満期（建玉が最大の満期）</td><td>大きな建玉が一度に決済されるので、満期の前後に値動きが出やすい</td></tr><tr><td>1月5日</td><td>米 求人・離職統計（JOLTS、11月分）</td><td>雇用の強さが、アメリカの金利の見通しを通じて価格に効く</td></tr></tbody></table></div>
+<div class="tbl"><table class="text"><thead><tr><th>日付</th><th>イベント</th><th>何に効くか</th></tr></thead><tbody><tr><td>12月23日</td><td>米 GDP（7〜9月期の確報値）と個人所得・支出（11月分、物価指数を含む）</td><td>物価の伸びが、アメリカの金利の見通しを通じて ETH とビットコインの価格に効く</td></tr><tr><td>12月25日</td><td>Deribit の ETH オプション満期（建玉が最大の満期）</td><td>大きな建玉が一度に決済されるので、満期の前後に値動きが出やすい</td></tr><tr><td>1月5日</td><td>米 求人・離職統計（JOLTS、11月分）</td><td>雇用の強さが、アメリカの金利の見通しを通じて価格に効く</td></tr></tbody></table></div>
 </section>
 
 <section>
