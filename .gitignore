@@ -9,6 +9,9 @@
 !_config.yml
 # 独自ドメインの宣言（GitHub Pages が読む）。
 !CNAME
+# サイトのアイコン（apple-touch-icon.png は上の *.png で入る）。
+!/favicon.ico
+!/favicon.svg
 
 # サイトの枠。*.html を全面許可すると、どこの .html でも公開側へ入ってしまうのでパスで開ける。
 !index.html
