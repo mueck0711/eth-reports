@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>この1か月の下げはビットコインが16.4%、ETH が5.0%で、直近1週間に比率が2.0%下がっても ETH の強さは残る | ETH 日次レポート 2026年12月31日</title>
+<meta name="description" content="今日までの1週間、ETH はビットコインと同じ向きに上げ、上げ幅が小さかったぶん比率が2.0%下がりました。">
+<meta property="og:title" content="この1か月の下げはビットコインが16.4%、ETH が5.0%で、直近1週間に比率が2.0%下がっても ETH の強さは残る">
+<meta property="og:description" content="今日までの1週間、ETH はビットコインと同じ向きに上げ、上げ幅が小さかったぶん比率が2.0%下がりました。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
+<style>
+/* 縦一列の読み物。図 → 注釈（小さく薄く） → 読み（本文）の順を、文字の大きさと濃さで分ける */
+:root {
+  --paper: #ffffff; --ink: #23235b; --muted: #61648f; --rule: #dfe1f4; --soft: #f1f2fd;
+  --sky: #e4e8fd; --f1: #c9c0fb; --f2: #a9cdf8; --f3: #f3bfdc; --f4: #a8a4f0; --f5: #a5e3dc; --f6: #8f9bea;
+  --accent: #5a48c8; --s2: #b07a2a; --s3: #6b8f71; --s4: #8a8f9e;
+  --pos: #3d8a5a; --neg: #b5523f; --call: #5a48c8;
+  --f-body: "LINE Seed JP", "Hiragino Sans", "Noto Sans JP", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #20204f; --ink: #eef0ff; --muted: #b3b6e0; --rule: #3b3c78; --soft: #2a2a62;
+  --sky: #2b2b68; --f1: #6a63b8; --f2: #4c6fb0; --f3: #8a5a9e; --f4: #4a4c9c; --f5: #3f7f94; --f6: #574aa0;
+  --accent: #b9b0ff; --s2: #d6a557; --s3: #8fb894; --s4: #a3a6cc;
+  --pos: #6cbf8a; --neg: #e08470; --call: #b9b0ff; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #20204f; --ink: #eef0ff; --muted: #b3b6e0; --rule: #3b3c78; --soft: #2a2a62;
+  --sky: #2b2b68; --f1: #6a63b8; --f2: #4c6fb0; --f3: #8a5a9e; --f4: #4a4c9c; --f5: #3f7f94; --f6: #574aa0;
+  --accent: #b9b0ff; --s2: #d6a557; --s3: #8fb894; --s4: #a3a6cc;
+  --pos: #6cbf8a; --neg: #e08470; --call: #b9b0ff; color-scheme: dark; }
+body { margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.85; }
+main { max-width: 688px; margin: 0 auto; padding-block: 0 80px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+/* 幅いっぱいの淡い帯に巻いた紙を1つ。サイトの assets/css/site.css の .masthead と揃える */
+header { position: relative; display: grid; align-content: center; gap: 10px; min-height: 220px; overflow: hidden;
+  margin-inline: calc(50% - 50vw); padding: 20px calc(50vw - 50%) 36px; background: var(--sky); }
+header > :not(.roll) { position: relative; max-width: 688px; padding-right: 174px; }
+.roll { position: absolute; right: max(16px, calc(50% - 344px)); top: 50%; height: 130px; width: auto; transform: translateY(-50%); }
+.f0 { fill: var(--sky); } .f1 { fill: var(--f1); } .f2 { fill: var(--f2); } .f3 { fill: var(--f3); }
+.f4 { fill: var(--f4); } .f5 { fill: var(--f5); } .f6 { fill: var(--f6); }
+@media (max-width: 560px) { header { min-height: 150px; } header > :not(.roll) { padding-right: 94px; } .roll { height: 68px; } }
+.eyebrow { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+h1 { font-weight: 800; font-size: clamp(22px, 4.6vw, 30px); line-height: 1.45; margin: 0; text-wrap: balance; }
+.trial { font-size: 13px; color: var(--muted); margin: 0; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; }
+.crumbs a { color: var(--muted); }
+.crumbs a:first-child { color: var(--ink); font-weight: 800; text-decoration: none; }
+a { color: var(--accent); }
+section { display: grid; gap: 14px; padding-block: 28px; border-bottom: 1px solid var(--rule); }
+h2 { font-weight: 800; font-size: 20px; margin: 0; }
+h3 { font-size: 16px; margin: 14px 0 0; color: var(--accent); text-wrap: balance; line-height: 1.6; }
+p { margin: 0; }
+.read { max-width: 40em; }
+.note { font-size: 13px; line-height: 1.7; color: var(--muted); display: grid; gap: 8px; }
+.note ul { margin: 0; padding-left: 1.2em; }
+.alt { font-size: 14px; color: var(--muted); max-width: 40em; }
+.pending { font-size: 13px; color: var(--muted); background: var(--soft); padding: 10px 14px; border-radius: 4px; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 60%; }
+th, td { text-align: right; padding: 3px 12px 3px 0; border-bottom: 1px solid var(--rule); }
+th:first-child, td:first-child { text-align: left; }
+.text th, .text td { text-align: left; vertical-align: top; line-height: 1.6; padding-block: 6px; }
+.text th:first-child, .text td:first-child { width: 5em; }  /* 「（米国時間）」が付いた日付は2行に折る */
+.text td:not(:first-child) { overflow-wrap: anywhere; }
+th, td { word-break: auto-phrase; }  /* 文節で折る（未対応のブラウザは無視する） */
+@media (max-width: 560px) { table { font-size: 14px; } th, td { padding-right: 8px; } }
+th { font-weight: 400; }
+figure.chart { margin: 0; }
+figure.chart svg { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--rule); stroke-width: 1; }
+.axis { stroke: var(--muted); stroke-width: 1; }
+.tick { fill: var(--muted); font-family: var(--f-body); font-size: 11px; }
+.ln { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.ln.s1 { stroke: var(--accent); } .ln.s2 { stroke: var(--s2); stroke-width: 1.5; }
+.ln.s3 { stroke: var(--s3); stroke-width: 1.5; } .ln.s4 { stroke: var(--s4); stroke-dasharray: 4 3; }
+.dot.s1 { fill: var(--accent); } .dot.s2 { fill: var(--s2); } .dot.s3 { fill: var(--s3); } .dot.s4 { fill: var(--s4); }
+.bar.pos { fill: var(--pos); } .bar.neg { fill: var(--neg); } .bar.call { fill: var(--call); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--muted); }
+.key::before { content: ""; display: inline-block; width: 14px; height: 3px; margin-right: 6px; vertical-align: middle; background: var(--accent); }
+.key.s2::before { background: var(--s2); } .key.s3::before { background: var(--s3); } .key.s4::before { background: var(--s4); }
+footer { padding-top: 20px; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg class="roll" viewBox="0 0 230 200" aria-hidden="true" focusable="false">
+<path class="f6" d="M0,184 H130 V200 H0 Z"/><circle class="f6" cx="130" cy="100" r="100"/>
+<circle class="f2" cx="130" cy="100" r="83"/><circle class="f1" cx="130" cy="100" r="66"/>
+<circle class="f3" cx="130" cy="100" r="49"/><circle class="f5" cx="130" cy="100" r="33"/>
+<circle class="f0" cx="130" cy="100" r="17"/>
+</svg>
+<nav class="crumbs" aria-label="サイト"><a href="../../">Rollup Daily</a><a href="../">日次レポートの一覧</a><a href="../2026-12-30/">前日の号</a></nav>
+<div class="eyebrow">2026年12月31日</div>
+<h1>この1か月の下げはビットコインが16.4%、ETH が5.0%で、直近1週間に比率が2.0%下がっても ETH の強さは残る</h1>
+<p class="trial">データは Binance・Coinbase・Farside・Deribit・validatorqueue.com から自動で取得しています。
+売買の推奨ではありません。</p>
+</header>
+
+<section>
+<h2>1. 何が起きたか</h2>
+<h3>図1　価格は50日移動平均のすぐ下で、デッドクロスは12月1日から続いている</h3>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="ETH 価格と移動平均 120日"><line class="grid" x1="56" x2="664" y1="178.3" y2="178.3"/><text class="tick" x="50" y="182.3" text-anchor="end">1,500</text><line class="grid" x1="56" x2="664" y1="119.3" y2="119.3"/><text class="tick" x="50" y="123.3" text-anchor="end">2,000</text><line class="grid" x1="56" x2="664" y1="60.2" y2="60.2"/><text class="tick" x="50" y="64.2" text-anchor="end">2,500</text><line class="grid" x1="204.2" x2="204.2" y1="14" y2="212"/><text class="tick" x="204.2" y="232" text-anchor="middle">10月</text><line class="grid" x1="362.6" x2="362.6" y1="14" y2="212"/><text class="tick" x="362.6" y="232" text-anchor="middle">11月</text><line class="grid" x1="515.8" x2="515.8" y1="14" y2="212"/><text class="tick" x="515.8" y="232" text-anchor="middle">12月</text><polyline class="ln s1" points="56.0,73.0 61.1,59.4 66.2,65.5 71.3,62.6 76.4,58.5 81.5,61.4 86.7,62.0 91.8,64.0 96.9,67.5 102.0,58.3 107.1,57.2 112.2,63.0 117.3,58.4 122.4,72.3 127.5,69.9 132.6,66.5 137.7,47.0 142.9,44.6 148.0,43.1 153.1,27.7 158.2,30.3 163.3,38.5 168.4,38.1 173.5,37.6 178.6,37.1 183.7,38.0 188.8,38.0 193.9,39.2 199.1,38.3 204.2,35.9 209.3,40.4 214.4,38.2 219.5,33.5 224.6,35.5 229.7,36.9 234.8,51.5 239.9,63.2 245.0,61.7 250.2,59.5 255.3,55.9 260.4,66.5 265.5,60.5 270.6,69.5 275.7,67.1 280.8,69.3 285.9,71.7 291.0,70.8 296.1,71.1 301.2,66.2 306.4,63.3 311.5,73.3 316.6,73.5 321.7,76.9 326.8,80.3 331.9,81.0 337.0,77.9 342.1,76.8 347.2,89.4 352.3,90.3 357.4,89.1 362.6,86.8 367.7,89.4 372.8,86.8 377.9,69.1 383.0,91.2 388.1,91.1 393.2,90.9 398.3,104.2 403.4,103.3 408.5,113.0 413.6,112.6 418.8,116.9 423.9,127.5 429.0,146.5 434.1,138.7 439.2,140.4 444.3,139.9 449.4,145.5 454.5,147.9 459.6,163.7 464.7,156.4 469.8,151.8 475.0,153.4 480.1,157.0 485.2,155.5 490.3,155.9 495.4,159.1 500.5,160.9 505.6,159.8 510.7,158.7 515.8,159.0 520.9,160.9 526.1,164.7 531.2,188.4 536.3,198.3 541.4,186.3 546.5,185.0 551.6,186.6 556.7,177.1 561.8,184.2 566.9,184.2 572.0,183.2 577.1,181.8 582.3,191.9 587.4,192.3 592.5,194.7 597.6,185.6 602.7,176.4 607.8,170.7 612.9,173.4 618.0,179.7 623.1,172.7 628.2,175.2 633.3,171.1 638.5,167.7 643.6,168.9 648.7,168.9 653.8,169.4 658.9,173.8 664.0,168.5"/><circle class="dot s1" cx="664.0" cy="168.5" r="3.5"/><polyline class="ln s2" points="56.0,112.8 61.1,111.4 66.2,110.0 71.3,108.5 76.4,107.0 81.5,105.5 86.7,104.1 91.8,102.9 96.9,101.7 102.0,100.2 107.1,98.6 112.2,97.2 117.3,95.9 122.4,94.7 127.5,93.5 132.6,92.2 137.7,90.6 142.9,88.8 148.0,86.9 153.1,84.8 158.2,82.7 163.3,80.8 168.4,78.9 173.5,77.1 178.6,75.2 183.7,73.4 188.8,71.6 193.9,69.7 199.1,67.8 204.2,65.8 209.3,64.0 214.4,62.1 219.5,60.1 224.6,58.1 229.7,56.2 234.8,54.7 239.9,54.2 245.0,53.8 250.2,53.8 255.3,53.5 260.4,53.6 265.5,53.5 270.6,53.6 275.7,53.8 280.8,54.0 285.9,54.1 291.0,54.2 296.1,54.2 301.2,54.2 306.4,54.1 311.5,54.1 316.6,54.4 321.7,54.6 326.8,55.0 331.9,55.4 337.0,55.7 342.1,56.0 347.2,56.6 352.3,57.0 357.4,57.6 362.6,58.2 367.7,58.7 372.8,59.3 377.9,59.2 383.0,59.7 388.1,60.2 393.2,61.0 398.3,62.2 403.4,63.4 408.5,65.1 413.6,66.8 418.8,68.4 423.9,70.2 429.0,72.3 434.1,74.4 439.2,76.4 444.3,78.4 449.4,80.6 454.5,82.8 459.6,85.3 464.7,87.6 469.8,89.9 475.0,92.3 480.1,94.7 485.2,97.1 490.3,99.2 495.4,101.1 500.5,103.1 505.6,105.1 510.7,107.2 515.8,109.0 520.9,111.0 526.1,112.9 531.2,115.4 536.3,117.9 541.4,120.2 546.5,122.5 551.6,124.8 556.7,127.0 561.8,129.5 566.9,131.7 572.0,133.9 577.1,136.0 582.3,138.2 587.4,140.4 592.5,142.8 597.6,144.9 602.7,146.7 607.8,148.3 612.9,150.0 618.0,151.8 623.1,153.5 628.2,155.3 633.3,157.3 638.5,158.8 643.6,160.4 648.7,161.9 653.8,163.3 658.9,164.7 664.0,165.8"/><circle class="dot s2" cx="664.0" cy="165.8" r="3.5"/><polyline class="ln s3" points="56.0,115.8 61.1,115.4 66.2,115.2 71.3,114.9 76.4,114.5 81.5,114.2 86.7,113.9 91.8,113.6 96.9,113.3 102.0,113.0 107.1,112.6 112.2,112.3 117.3,112.0 122.4,111.7 127.5,111.5 132.6,111.2 137.7,110.8 142.9,110.5 148.0,110.1 153.1,109.7 158.2,109.3 163.3,108.9 168.4,108.4 173.5,108.0 178.6,107.6 183.7,107.2 188.8,106.9 193.9,106.5 199.1,106.2 204.2,105.9 209.3,105.7 214.4,105.5 219.5,105.2 224.6,104.8 229.7,104.5 234.8,104.2 239.9,104.0 245.0,103.8 250.2,103.5 255.3,103.3 260.4,103.1 265.5,102.8 270.6,102.6 275.7,102.3 280.8,102.0 285.9,101.9 291.0,101.7 296.1,101.5 301.2,101.3 306.4,101.0 311.5,100.9 316.6,100.7 321.7,100.6 326.8,100.5 331.9,100.5 337.0,100.4 342.1,100.4 347.2,100.3 352.3,100.4 357.4,100.4 362.6,100.5 367.7,100.5 372.8,100.6 377.9,100.6 383.0,100.6 388.1,100.6 393.2,100.7 398.3,100.8 403.4,101.0 408.5,101.1 413.6,101.3 418.8,101.5 423.9,101.7 429.0,102.0 434.1,102.2 439.2,102.5 444.3,102.8 449.4,103.1 454.5,103.4 459.6,103.9 464.7,104.3 469.8,104.6 475.0,105.0 480.1,105.3 485.2,105.7 490.3,106.1 495.4,106.5 500.5,106.9 505.6,107.2 510.7,107.6 515.8,107.9 520.9,108.3 526.1,108.6 531.2,109.0 536.3,109.4 541.4,109.9 546.5,110.3 551.6,110.6 556.7,111.0 561.8,111.4 566.9,111.8 572.0,112.1 577.1,112.5 582.3,112.8 587.4,113.2 592.5,113.6 597.6,113.9 602.7,114.2 607.8,114.4 612.9,114.6 618.0,114.7 623.1,114.7 628.2,114.8 633.3,114.8 638.5,114.9 643.6,114.9 648.7,115.0 653.8,115.0 658.9,115.1 664.0,115.2"/><circle class="dot s3" cx="664.0" cy="115.2" r="3.5"/></svg><figcaption class="legend"><span class="key s1">ETH 価格（日足終値）</span><span class="key s2">50日移動平均</span><span class="key s3">200日移動平均</span></figcaption></figure>
+<div class="note">
+<p>線は日足の終値（UTC 区切り）。最後の点は12月30日（UTC。集計途中）の値です。</p>
+<div class="tbl"><table><thead><tr><th></th><th>値</th></tr></thead><tbody><tr><td>最新</td><td>1,583ドル</td></tr><tr><td>前日終値</td><td>1,538ドル</td></tr><tr><td>50日移動平均</td><td>1,606ドル</td></tr><tr><td>200日移動平均</td><td>2,035ドル</td></tr></tbody></table></div>
+<ul><li>50日移動平均と200日移動平均の上下が最後に入れ替わったのは2026年12月1日</li></ul>
+</div>
+<p class="read">価格は50日移動平均をわずかに下回っています。12月30日の値は1,583ドルで、前日の終値1,538ドルより2.9%高い水準です（集計途中）。50日移動平均は1,606ドルです。50日平均が200日平均（2,035ドル）の下にあるデッドクロス（＝短い期間の平均が長い期間の平均を下回った状態）は、12月1日から続いています。</p>
+
+<h3>図2　この1週間はビットコインの上げのほうが大きく、比率の下げはほぼ12月24日の1日で生まれた</h3>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="ETH とビットコインの30日騰落率"><line class="grid" x1="56" x2="664" y1="151.0" y2="151.0"/><text class="tick" x="50" y="155.0" text-anchor="end">-20%</text><line class="grid" x1="56" x2="664" y1="89.9" y2="89.9"/><text class="tick" x="50" y="93.9" text-anchor="end">-10%</text><line class="grid" x1="56" x2="664" y1="28.7" y2="28.7"/><text class="tick" x="50" y="32.7" text-anchor="end">0%</text><line class="grid" x1="76.3" x2="76.3" y1="14" y2="212"/><text class="tick" x="76.3" y="232" text-anchor="middle">12月</text><polyline class="ln s1" points="56.0,28.7 76.3,29.4 96.5,35.4 116.8,47.4 137.1,120.9 157.3,152.0 177.6,114.5 197.9,110.4 218.1,115.5 238.4,85.7 258.7,108.1 278.9,108.0 299.2,104.8 319.5,100.5 339.7,131.9 360.0,133.1 380.3,140.7 400.5,112.4 420.8,83.7 441.1,66.0 461.3,74.2 481.6,94.1 501.9,72.3 522.1,79.8 542.4,67.1 562.7,56.7 582.9,60.3 603.2,60.5 623.5,62.0 643.7,75.6 664.0,59.1"/><circle class="dot s1" cx="664.0" cy="59.1" r="3.5"/><polyline class="ln s4" points="56.0,28.7 76.3,27.7 96.5,35.2 116.8,97.7 137.1,173.2 157.3,198.3 177.6,163.8 197.9,153.5 218.1,154.6 238.4,122.6 258.7,158.7 278.9,158.3 299.2,151.6 319.5,151.9 339.7,170.7 360.0,185.5 380.3,188.3 400.5,180.1 420.8,170.9 441.1,157.1 461.3,163.6 481.6,178.0 501.9,147.3 522.1,157.3 542.4,135.1 562.7,128.2 582.9,133.9 603.2,134.5 623.5,137.0 643.7,146.8 664.0,129.3"/><circle class="dot s4" cx="664.0" cy="129.3" r="3.5"/></svg><figcaption class="legend"><span class="key s1">ETH</span><span class="key s4">ビットコイン</span></figcaption></figure>
+<div class="note">
+<p>30日前の終値を0%として、そこからの上下を描いています。</p>
+<div class="tbl"><table><thead><tr><th>期間</th><th>ETH</th><th>ビットコイン</th><th>ETH/BTC 比率</th></tr></thead><tbody><tr><td>1日</td><td>+2.9%</td><td>+3.5%</td><td>-0.6%</td></tr><tr><td>7日</td><td>+3.7%</td><td>+5.8%</td><td>-2.0%</td></tr><tr><td>30日</td><td>-5.0%</td><td>-16.4%</td><td>+13.7%</td></tr></tbody></table></div>
+</div>
+<p class="read">この1週間は、ETH もビットコインも上げましたが、ビットコインの上げのほうが大きくなりました。ETH の+3.7%に対してビットコインは+5.8%で、ETH/BTC 比率（＝1 ETH が何ビットコインに当たるか）は-2.0%です。この下げのほぼすべては12月24日の1日で生まれました（ETH +2.3%、ビットコイン +4.6%、比率 -2.2%）。そのあとの日は、比率の動きがどれも1%未満です。</p><p class="read">30日で見ると向きは逆になります。ビットコインの-16.4%に対して ETH は-5.0%で、比率は+13.7%です。30日（集計途中）の1日は ETH が+2.9%、ビットコインが+3.5%で、比率の動きは-0.6%でした。</p>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="ETH/BTC 比率 90日"><line class="grid" x1="56" x2="664" y1="184.2" y2="184.2"/><text class="tick" x="50" y="188.2" text-anchor="end">0.0280</text><line class="grid" x1="56" x2="664" y1="124.2" y2="124.2"/><text class="tick" x="50" y="128.2" text-anchor="end">0.0300</text><line class="grid" x1="56" x2="664" y1="64.3" y2="64.3"/><text class="tick" x="50" y="68.3" text-anchor="end">0.0320</text><line class="grid" x1="260.9" x2="260.9" y1="14" y2="212"/><text class="tick" x="260.9" y="232" text-anchor="middle">11月</text><line class="grid" x1="465.9" x2="465.9" y1="14" y2="212"/><text class="tick" x="465.9" y="232" text-anchor="middle">12月</text><polyline class="ln s1" points="56.0,76.9 62.8,73.3 69.7,78.7 76.5,76.3 83.3,78.4 90.2,97.3 97.0,116.4 103.8,120.9 110.7,118.2 117.5,115.5 124.3,127.2 131.1,123.0 138.0,134.7 144.8,132.9 151.6,133.5 158.5,139.5 165.3,143.1 172.1,142.8 179.0,139.2 185.8,141.6 192.6,144.0 199.5,142.2 206.3,149.1 213.1,151.8 220.0,154.2 226.8,152.7 233.6,153.9 240.4,157.2 247.3,153.3 254.1,151.8 260.9,152.7 267.8,144.3 274.6,143.4 281.4,120.3 288.3,142.2 295.1,138.3 301.9,138.3 308.8,171.6 315.6,174.3 322.4,189.3 329.3,190.8 336.1,176.1 342.9,176.7 349.8,196.8 356.6,181.5 363.4,182.4 370.2,181.5 377.1,179.1 383.9,173.7 390.7,198.3 397.6,184.5 404.4,179.7 411.2,186.6 418.1,182.1 424.9,184.5 431.7,187.2 438.6,191.7 445.4,191.7 452.2,196.5 459.1,185.7 465.9,188.1 472.7,186.0 479.6,108.1 486.4,91.9 493.2,97.9 500.0,99.1 506.9,111.7 513.7,118.2 520.5,126.0 527.4,97.6 534.2,98.2 541.0,105.4 547.9,97.6 554.7,116.4 561.5,89.2 568.4,97.6 575.2,62.5 582.0,30.1 588.9,27.7 595.7,28.6 602.5,33.7 609.3,58.3 616.2,51.4 623.0,73.0 629.8,68.8 636.7,64.0 643.5,63.1 650.3,61.0 657.2,64.9 664.0,70.6"/><circle class="dot s1" cx="664.0" cy="70.6" r="3.5"/></svg><figcaption class="legend"><span class="key s1">ETH/BTC 比率</span></figcaption></figure>
+</section>
+
+<section>
+<h2>2. なぜ動いたか：きっかけと、需給のどこが動いたか</h2>
+<p class="read">30日（集計途中）の上げについて、はっきりしたきっかけは見当たりません。ETH の上げはビットコインとほぼ同じ幅で、ビットコインと一緒に上げたものです。同じ日に、アメリカの中央銀行が12月の会合の議事要旨を公表しました。ほぼ全員が追加の利上げを適当と見ていたことが分かりましたが、これは値下がりの向きの材料です。上げとは逆向きなので、上げの理由にはなりません。前日29日の下げにも、はっきりしたきっかけは見当たりません。</p><p class="read">この1週間の比率の下げは、ほとんどが12月24日の1日で生まれています。この日の上げは、アメリカと中国が貿易の休戦を延ばしたことなどと結びつけて報じられています。外部環境でビットコインが大きく上げ、ETH の上げはその半分ほどでした。背景には、アメリカの中央銀行が12月9日に利上げを決め、議事要旨でもさらに上げる構えを見せていることがあります。</p><p class="read">ETH 自身の需給を見ると、この1週間はどこも大きくは動いていません。建玉（＝まだ決済されていない先物の契約の量）は1週間で+2.0%と少し増えました。資金調達率（＝先物の買い方が売り方に払う手数料）はプラスのままです。現物 ETH ETF からは直近5営業日で4,000万ドルが出ていて、アメリカの買い手が上げを支えたとは言えません。</p>
+
+</section>
+
+<section>
+<h2>3. 市場参加者はいまどう見ているか</h2>
+<h3>① アメリカの価格は60日続けて割安で、ETF は直近5営業日で4,000万ドルの流出</h3>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="現物 ETH ETF の日次資金フロー"><line class="grid" x1="56" x2="664" y1="152.2" y2="152.2"/><text class="tick" x="50" y="156.2" text-anchor="end">-100</text><line class="grid" x1="56" x2="664" y1="68.7" y2="68.7"/><text class="tick" x="50" y="72.7" text-anchor="end">0</text><line class="grid" x1="268.1" x2="268.1" y1="14" y2="212"/><text class="tick" x="268.1" y="232" text-anchor="middle">12月</text><rect class="bar neg" x="48.9" y="68.7" width="14.2" height="7.0"/><rect class="bar neg" x="63.0" y="68.7" width="14.2" height="24.3"/><rect class="bar neg" x="77.2" y="68.7" width="14.2" height="33.2"/><rect class="bar neg" x="91.3" y="68.7" width="14.2" height="109.5"/><rect class="bar neg" x="105.5" y="68.7" width="14.2" height="81.2"/><rect class="bar neg" x="147.9" y="68.7" width="14.2" height="70.9"/><rect class="bar neg" x="162.0" y="68.7" width="14.2" height="53.5"/><rect class="bar neg" x="176.2" y="68.7" width="14.2" height="57.2"/><rect class="bar neg" x="204.4" y="68.7" width="14.2" height="57.9"/><rect class="bar neg" x="246.9" y="68.7" width="14.2" height="109.1"/><rect class="bar neg" x="261.0" y="68.7" width="14.2" height="0.4"/><rect class="bar neg" x="275.1" y="68.7" width="14.2" height="6.8"/><rect class="bar neg" x="289.3" y="68.7" width="14.2" height="129.6"/><rect class="bar neg" x="303.4" y="68.7" width="14.2" height="58.4"/><rect class="bar neg" x="345.8" y="68.7" width="14.2" height="28.0"/><rect class="bar neg" x="360.0" y="68.7" width="14.2" height="8.6"/><rect class="bar pos" x="374.1" y="63.6" width="14.2" height="5.1"/><rect class="bar pos" x="388.3" y="52.8" width="14.2" height="15.9"/><rect class="bar neg" x="402.4" y="68.7" width="14.2" height="2.5"/><rect class="bar neg" x="444.8" y="68.7" width="14.2" height="38.8"/><rect class="bar pos" x="459.0" y="57.0" width="14.2" height="11.7"/><rect class="bar neg" x="473.1" y="68.7" width="14.2" height="10.0"/><rect class="bar pos" x="487.2" y="27.7" width="14.2" height="41.1"/><rect class="bar pos" x="501.4" y="32.8" width="14.2" height="35.9"/><rect class="bar pos" x="543.8" y="46.5" width="14.2" height="22.2"/><rect class="bar neg" x="557.9" y="68.7" width="14.2" height="27.1"/><rect class="bar neg" x="572.1" y="68.7" width="14.2" height="11.4"/><rect class="bar pos" x="586.2" y="38.3" width="14.2" height="30.4"/><rect class="bar neg" x="642.8" y="68.7" width="14.2" height="8.1"/><rect class="bar neg" x="656.9" y="68.7" width="14.2" height="16.7"/><line class="axis" x1="56" x2="664" y1="68.7" y2="68.7"/></svg></figure>
+<div class="note">
+<p>米国の現物 ETH ETF 全体の、1日ごとの資金の出入り（百万ドル）。下向きが流出です。</p>
+<div class="tbl"><table><thead><tr><th>期間</th><th>合計</th></tr></thead><tbody><tr><td>最新（12月29日）</td><td>-20.0百万ドル</td></tr><tr><td>直近5営業日</td><td>-40百万ドル</td></tr><tr><td>直近20営業日</td><td>-221百万ドル</td></tr></tbody></table></div>
+</div>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="Coinbase Premium 60日"><line class="grid" x1="56" x2="664" y1="173.5" y2="173.5"/><text class="tick" x="50" y="177.5" text-anchor="end">-0.20%</text><line class="grid" x1="56" x2="664" y1="100.6" y2="100.6"/><text class="tick" x="50" y="104.6" text-anchor="end">-0.10%</text><line class="grid" x1="56" x2="664" y1="27.7" y2="27.7"/><text class="tick" x="50" y="31.7" text-anchor="end">0%</text><line class="grid" x1="66.3" x2="66.3" y1="14" y2="212"/><text class="tick" x="66.3" y="232" text-anchor="middle">11月</text><line class="grid" x1="375.5" x2="375.5" y1="14" y2="212"/><text class="tick" x="375.5" y="232" text-anchor="middle">12月</text><rect class="bar neg" x="52.5" y="27.7" width="7.1" height="97.0"/><rect class="bar neg" x="62.8" y="27.7" width="7.1" height="98.7"/><rect class="bar neg" x="73.1" y="27.7" width="7.1" height="117.5"/><rect class="bar neg" x="83.4" y="27.7" width="7.1" height="100.3"/><rect class="bar neg" x="93.7" y="27.7" width="7.1" height="70.4"/><rect class="bar neg" x="104.0" y="27.7" width="7.1" height="110.8"/><rect class="bar neg" x="114.3" y="27.7" width="7.1" height="107.5"/><rect class="bar neg" x="124.6" y="27.7" width="7.1" height="120.1"/><rect class="bar neg" x="134.9" y="27.7" width="7.1" height="73.3"/><rect class="bar neg" x="145.2" y="27.7" width="7.1" height="105.5"/><rect class="bar neg" x="155.5" y="27.7" width="7.1" height="93.4"/><rect class="bar neg" x="165.8" y="27.7" width="7.1" height="93.2"/><rect class="bar neg" x="176.1" y="27.7" width="7.1" height="85.9"/><rect class="bar neg" x="186.4" y="27.7" width="7.1" height="60.4"/><rect class="bar neg" x="196.7" y="27.7" width="7.1" height="32.6"/><rect class="bar neg" x="207.0" y="27.7" width="7.1" height="32.2"/><rect class="bar neg" x="217.3" y="27.7" width="7.1" height="66.1"/><rect class="bar neg" x="227.6" y="27.7" width="7.1" height="109.1"/><rect class="bar neg" x="237.9" y="27.7" width="7.1" height="104.6"/><rect class="bar neg" x="248.2" y="27.7" width="7.1" height="80.5"/><rect class="bar neg" x="258.6" y="27.7" width="7.1" height="170.7"/><rect class="bar neg" x="268.9" y="27.7" width="7.1" height="144.0"/><rect class="bar neg" x="279.2" y="27.7" width="7.1" height="128.5"/><rect class="bar neg" x="289.5" y="27.7" width="7.1" height="91.6"/><rect class="bar neg" x="299.8" y="27.7" width="7.1" height="109.4"/><rect class="bar neg" x="310.1" y="27.7" width="7.1" height="97.8"/><rect class="bar neg" x="320.4" y="27.7" width="7.1" height="96.6"/><rect class="bar neg" x="330.7" y="27.7" width="7.1" height="71.9"/><rect class="bar neg" x="341.0" y="27.7" width="7.1" height="68.6"/><rect class="bar neg" x="351.3" y="27.7" width="7.1" height="73.5"/><rect class="bar neg" x="361.6" y="27.7" width="7.1" height="87.1"/><rect class="bar neg" x="371.9" y="27.7" width="7.1" height="84.1"/><rect class="bar neg" x="382.2" y="27.7" width="7.1" height="95.6"/><rect class="bar neg" x="392.5" y="27.7" width="7.1" height="131.4"/><rect class="bar neg" x="402.8" y="27.7" width="7.1" height="38.7"/><rect class="bar neg" x="413.1" y="27.7" width="7.1" height="97.0"/><rect class="bar neg" x="423.4" y="27.7" width="7.1" height="58.6"/><rect class="bar neg" x="433.7" y="27.7" width="7.1" height="55.6"/><rect class="bar neg" x="444.0" y="27.7" width="7.1" height="50.5"/><rect class="bar neg" x="454.4" y="27.7" width="7.1" height="3.4"/><rect class="bar neg" x="464.7" y="27.7" width="7.1" height="65.4"/><rect class="bar neg" x="475.0" y="27.7" width="7.1" height="31.7"/><rect class="bar neg" x="485.3" y="27.7" width="7.1" height="30.0"/><rect class="bar neg" x="495.6" y="27.7" width="7.1" height="39.7"/><rect class="bar neg" x="505.9" y="27.7" width="7.1" height="61.1"/><rect class="bar neg" x="516.2" y="27.7" width="7.1" height="116.1"/><rect class="bar neg" x="526.5" y="27.7" width="7.1" height="94.3"/><rect class="bar neg" x="536.8" y="27.7" width="7.1" height="107.0"/><rect class="bar neg" x="547.1" y="27.7" width="7.1" height="43.8"/><rect class="bar neg" x="557.4" y="27.7" width="7.1" height="43.4"/><rect class="bar neg" x="567.7" y="27.7" width="7.1" height="62.4"/><rect class="bar neg" x="578.0" y="27.7" width="7.1" height="81.9"/><rect class="bar neg" x="588.3" y="27.7" width="7.1" height="90.5"/><rect class="bar neg" x="598.6" y="27.7" width="7.1" height="91.7"/><rect class="bar neg" x="608.9" y="27.7" width="7.1" height="42.5"/><rect class="bar neg" x="619.2" y="27.7" width="7.1" height="53.7"/><rect class="bar neg" x="629.5" y="27.7" width="7.1" height="64.6"/><rect class="bar neg" x="639.8" y="27.7" width="7.1" height="59.1"/><rect class="bar neg" x="650.1" y="27.7" width="7.1" height="83.8"/><rect class="bar neg" x="660.5" y="27.7" width="7.1" height="86.3"/><line class="axis" x1="56" x2="664" y1="27.7" y2="27.7"/></svg></figure>
+<div class="note">
+<p>Coinbase（アメリカの取引所）と Binance の ETH 価格の差。マイナスはアメリカのほうが安い＝売りが多い目安。
+確定した日だけを描いています。</p>
+<ul><li>直近7日平均 -0.094%（その前の7日 -0.103%）</li>
+<li>直近60日でプラスだった日は0日</li></ul>
+</div>
+<p class="read">アメリカの買い手は売り越しのままです。現物 ETH ETF からは直近5営業日で4,000万ドル、20営業日で2.21億ドルが出ており、20営業日のうち13日が流出でした。12月29日も2,000万ドルの流出です。12月30日の分はまだ出そろっていません。Coinbase Premium（＝アメリカの取引所の価格がどれだけ高いか）は1週間平均で-0.094%です。その前の週の-0.103%とほぼ同じで、直近60日にプラスの日は一度もありません。</p>
+
+<h3>② 解除の待ちは115.3万 ETH まで減り、参入の待ちは12月18日の32.6万から5.5万 ETH に縮んだ</h3>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="ステーキングの待ち行列 60日"><line class="grid" x1="56" x2="664" y1="198.4" y2="198.4"/><text class="tick" x="50" y="202.4" text-anchor="end">0万</text><line class="grid" x1="56" x2="664" y1="142.1" y2="142.1"/><text class="tick" x="50" y="146.1" text-anchor="end">50万</text><line class="grid" x1="56" x2="664" y1="85.8" y2="85.8"/><text class="tick" x="50" y="89.8" text-anchor="end">100万</text><line class="grid" x1="56" x2="664" y1="29.5" y2="29.5"/><text class="tick" x="50" y="33.5" text-anchor="end">150万</text><line class="grid" x1="76.3" x2="76.3" y1="14" y2="212"/><text class="tick" x="76.3" y="232" text-anchor="middle">11月</text><line class="grid" x1="380.3" x2="380.3" y1="14" y2="212"/><text class="tick" x="380.3" y="232" text-anchor="middle">12月</text><polyline class="ln s1" points="56.0,198.0 66.1,198.3 76.3,198.3 86.4,198.2 96.5,195.1 106.7,194.4 116.8,196.4 126.9,197.8 137.1,197.6 147.2,197.7 157.3,197.8 167.5,193.0 177.6,178.6 187.7,168.6 197.9,168.7 208.0,171.6 218.1,176.6 228.3,180.0 238.4,176.3 248.5,174.6 258.7,178.0 268.8,179.6 278.9,178.7 289.1,183.2 299.2,186.8 309.3,188.8 319.5,187.8 329.6,190.8 339.7,189.2 349.9,192.0 360.0,196.8 370.1,194.3 380.3,165.1 390.4,136.2 400.5,123.4 410.7,123.5 420.8,117.5 430.9,108.9 441.1,81.1 451.2,62.0 461.3,48.1 471.5,40.1 481.6,28.5 491.7,29.7 501.9,34.2 512.0,38.0 522.1,34.4 532.3,28.9 542.4,27.7 552.5,28.3 562.7,31.7 572.8,38.2 582.9,43.5 593.1,40.3 603.2,43.0 613.3,48.5 623.5,54.1 633.6,59.5 643.7,65.1 653.9,67.0 664.0,68.6"/><circle class="dot s1" cx="664.0" cy="68.6" r="3.5"/><polyline class="ln s3" points="56.0,59.0 66.1,63.2 76.3,68.8 86.4,73.8 96.5,77.4 106.7,81.0 116.8,82.9 126.9,86.3 137.1,89.3 147.2,94.0 157.3,96.6 167.5,96.4 177.6,95.5 187.7,95.1 197.9,94.7 208.0,97.0 218.1,93.4 228.3,95.3 238.4,98.4 248.5,99.3 258.7,102.7 268.8,105.2 278.9,109.1 289.1,113.6 299.2,117.0 309.3,119.8 319.5,120.3 329.6,121.8 339.7,124.2 349.9,127.3 360.0,132.8 370.1,136.7 380.3,139.1 390.4,140.6 400.5,140.9 410.7,142.1 420.8,140.8 430.9,135.5 441.1,140.3 451.2,144.2 461.3,148.5 471.5,151.8 481.6,143.5 491.7,148.5 501.9,153.5 512.0,157.9 522.1,161.2 532.3,165.1 542.4,162.3 552.5,161.7 562.7,165.8 572.8,169.9 582.9,173.3 593.1,176.2 603.2,178.3 613.3,179.0 623.5,181.3 633.6,180.5 643.7,184.6 653.9,189.2 664.0,192.2"/><circle class="dot s3" cx="664.0" cy="192.2" r="3.5"/></svg><figcaption class="legend"><span class="key s1">解除の待ち行列</span><span class="key s3">参入の待ち行列</span></figcaption></figure>
+<div class="note">
+<p>ステーキングの出入りを待っている ETH の量。
+出入りは1日あたり約5.8万 ETH ずつしか処理されないため、それを超える申し込みは行列になります。
+</p>
+<div class="tbl"><table><thead><tr><th></th><th>ETH</th><th>待ち日数</th></tr></thead><tbody><tr><td>解除（12月17日・30日の最大）</td><td>1,516,366</td><td>27.4日</td></tr><tr><td>解除（12月29日）</td><td>1,153,051</td><td>21.1日</td></tr><tr><td>参入（12月29日）</td><td>55,472</td><td>1.0日</td></tr></tbody></table></div>
+<ul><li>解除は待ちが無くても最短で約1.1日かかる。1.1〜1.2日は「行列がほぼ空」の意味</li></ul>
+</div>
+<p class="read">解除の待ち行列は、12月17日の151.6万 ETH から12月29日には115.3万 ETH まで減りました（待ちは21.1日）。新たな解除の申し込みが、処理できる速さ（1日あたり約5.8万 ETH）を下回る日が続いています。預け入れを待つ参入の待ち行列も、12月18日の32.6万 ETH から5.5万 ETH（待ちは1.0日）まで縮みました。</p>
+
+<h3>③ 先物：価格の上げに合わせて建玉は少し増え、資金調達率はプラスが続く</h3>
+<figure class="chart"><svg viewBox="0 0 680 240" role="img" aria-label="資金調達率 約30日"><line class="grid" x1="56" x2="664" y1="189.9" y2="189.9"/><text class="tick" x="50" y="193.9" text-anchor="end">-5%</text><line class="grid" x1="56" x2="664" y1="139.0" y2="139.0"/><text class="tick" x="50" y="143.0" text-anchor="end">0%</text><line class="grid" x1="56" x2="664" y1="88.2" y2="88.2"/><text class="tick" x="50" y="92.2" text-anchor="end">5%</text><line class="grid" x1="56" x2="664" y1="37.3" y2="37.3"/><text class="tick" x="50" y="41.3" text-anchor="end">10%</text><line class="grid" x1="117.4" x2="117.4" y1="14" y2="212"/><text class="tick" x="117.4" y="232" text-anchor="middle">12月</text><polyline class="ln s1" points="56.0,143.7 62.1,55.3 68.3,105.5 74.4,114.2 80.6,52.1 86.7,101.4 92.8,71.3 99.0,100.0 105.1,56.4 111.3,91.2 117.4,46.3 123.6,27.7 129.7,27.7 135.8,72.4 142.0,82.1 148.1,72.2 154.3,52.5 160.4,131.6 166.5,86.4 172.7,27.7 178.8,103.7 185.0,54.7 191.1,53.1 197.3,153.3 203.4,143.2 209.5,108.2 215.7,44.7 221.8,133.2 228.0,125.6 234.1,153.7 240.2,180.3 246.4,145.2 252.5,184.8 258.7,95.9 264.8,87.3 270.9,163.3 277.1,93.9 283.2,184.0 289.4,173.0 295.5,158.5 301.7,86.4 307.8,131.0 313.9,142.7 320.1,130.2 326.2,146.0 332.4,114.6 338.5,122.2 344.6,136.3 350.8,108.5 356.9,129.2 363.1,83.9 369.2,132.3 375.4,167.4 381.5,94.7 387.6,151.8 393.8,99.3 399.9,78.6 406.1,93.0 412.2,78.7 418.3,47.6 424.5,27.7 430.6,27.7 436.8,138.9 442.9,105.0 449.1,27.7 455.2,27.7 461.3,33.8 467.5,27.7 473.6,27.7 479.8,62.7 485.9,105.5 492.0,106.7 498.2,102.6 504.3,118.9 510.5,62.0 516.6,111.5 522.7,35.7 528.9,142.0 535.0,87.7 541.2,27.7 547.3,27.7 553.5,27.7 559.6,131.0 565.7,126.7 571.9,35.8 578.0,80.0 584.2,146.3 590.3,117.9 596.4,93.5 602.6,140.4 608.7,74.2 614.9,73.4 621.0,106.1 627.2,108.2 633.3,84.4 639.4,85.7 645.6,58.0 651.7,198.3 657.9,27.7 664.0,38.1"/><circle class="dot s1" cx="664.0" cy="38.1" r="3.5"/></svg><figcaption class="legend"><span class="key s1">資金調達率（年率）</span></figcaption></figure>
+<div class="note">
+<p>Binance の ETH 無期限先物。資金調達率は8時間ごとの値を年率に直したもので、プラスはロングがショートに
+払っている＝ロングが多い状態。</p>
+<div class="tbl"><table><thead><tr><th></th><th>値</th></tr></thead><tbody><tr><td>資金調達率（最新）</td><td>年率 +9.9%</td></tr><tr><td>同・直近7日平均</td><td>年率 +5.2%（その前の7日 +6.6%）</td></tr><tr><td>建玉（最新）</td><td>279万 ETH</td></tr><tr><td>建玉の7日変化</td><td>+2.0%</td></tr></tbody></table></div>
+</div>
+<p class="read">価格が1週間で+3.7%動くあいだに、建玉は+2.0%増えました。資金調達率は1週間平均で年率+5.2%とプラスで、その前の週の+6.6%より下がっています。最新値は+9.9%です。ロング（＝値上がりで利益が出る持ち高）を少しずつ積み増す動きはありますが、建玉の増え方は大きくありません。</p>
+
+<h3>④ オプション：建玉が最大の1月29日満期はプットが多く、3週間以内の満期3本のうち2本もプットが多い</h3>
+<figure class="chart"><svg viewBox="0 0 680 264" role="img" aria-label="満期ごとのプットとコールの建玉"><text class="tick" x="378" y="14" text-anchor="end">← プット</text><text class="tick" x="394" y="14">コール →</text><text class="tick" x="84" y="37" text-anchor="end">12/31</text><rect class="bar neg" x="381.4" y="24" width="4.6" height="17"/><rect class="bar call" x="386.0" y="24" width="8.9" height="17"/><text class="tick" x="676" y="37" text-anchor="end">0.52</text><text class="tick" x="84" y="63" text-anchor="end">1/1</text><rect class="bar neg" x="318.5" y="50" width="67.5" height="17"/><rect class="bar call" x="386.0" y="50" width="51.4" height="17"/><text class="tick" x="676" y="63" text-anchor="end">1.31</text><text class="tick" x="84" y="89" text-anchor="end">1/2</text><rect class="bar neg" x="384.4" y="76" width="1.6" height="17"/><rect class="bar call" x="386.0" y="76" width="5.3" height="17"/><text class="tick" x="676" y="89" text-anchor="end">0.31</text><text class="tick" x="84" y="115" text-anchor="end">1/3</text><rect class="bar neg" x="385.7" y="102" width="0.3" height="17"/><rect class="bar call" x="386.0" y="102" width="0.0" height="17"/><text class="tick" x="676" y="115" text-anchor="end">9.17</text><text class="tick" x="84" y="141" text-anchor="end">1/8</text><rect class="bar neg" x="366.0" y="128" width="20.0" height="17"/><rect class="bar call" x="386.0" y="128" width="27.3" height="17"/><text class="tick" x="676" y="141" text-anchor="end">0.73</text><text class="tick" x="84" y="167" text-anchor="end">1/15</text><rect class="bar neg" x="377.4" y="154" width="8.6" height="17"/><rect class="bar call" x="386.0" y="154" width="7.1" height="17"/><text class="tick" x="676" y="167" text-anchor="end">1.22</text><text class="tick" x="84" y="193" text-anchor="end">1/29</text><rect class="bar neg" x="127.8" y="180" width="258.2" height="17"/><rect class="bar call" x="386.0" y="180" width="198.5" height="17"/><text class="tick" x="676" y="193" text-anchor="end">1.30</text><text class="tick" x="84" y="219" text-anchor="end">2/26</text><rect class="bar neg" x="351.4" y="206" width="34.6" height="17"/><rect class="bar call" x="386.0" y="206" width="38.4" height="17"/><text class="tick" x="676" y="219" text-anchor="end">0.90</text><text class="tick" x="84" y="245" text-anchor="end">3/26</text><rect class="bar neg" x="272.3" y="232" width="113.7" height="17"/><rect class="bar call" x="386.0" y="232" width="251.6" height="17"/><text class="tick" x="676" y="245" text-anchor="end">0.45</text><line class="axis" x1="386.0" x2="386.0" y1="20" y2="260"/></svg></figure>
+<div class="note">
+<p>Deribit の ETH オプションの建玉（ETH 枚数）。左がプット（下落への備え）、右がコール（上昇への賭け）。
+右端の数字はプット÷コール。</p>
+<ul><li>最も近い12月31日満期で最も建玉の多いプット：行使価格 1,560ドル・934 ETH</li>
+<li>建玉が最大の満期は1月29日（プット÷コール 1.30）</li></ul>
+</div>
+<p class="read">オプションの参加者は、引き続き下げへの備えを厚くしています。建玉が最大の1月29日満期は、プット（＝値下がりに備える権利）がコール（＝値上がりに備える権利）の1.3倍です。3週間以内の満期3本（建玉の小さい満期を除く）のうち、1月1日と1月15日の2本はプットが多く、1月8日満期はコールが多くなっています（プット÷コール 0.73）。もっと先の3月26日満期は、コールがプットのおよそ2倍です（プット÷コール 0.45）。</p>
+</section>
+
+<section>
+<h2>4. 価格に影響しうる直近のイベント</h2>
+<div class="tbl"><table class="text"><thead><tr><th>日付</th><th>イベント</th><th>何に効くか</th></tr></thead><tbody><tr><td>1月7日</td><td>イーサリアムのコンセンサス層のアップグレード（自動のアテスタ・スラッシングを一時停止。15:27 JST）</td><td>ステーキングの罰則の仕組みが変わる。ノードを自分で動かす人は事前に更新が必要</td></tr><tr><td>1月8日</td><td>米雇用統計（12月分）</td><td>追加の利上げの見通しに効く</td></tr><tr><td>1月13日</td><td>米消費者物価指数 CPI（12月分）</td><td>物価の勢いと、追加の利上げの見通しに効く</td></tr></tbody></table></div>
+</section>
+
+<section>
+<h2>まとめ：今日の動きは何だったか</h2>
+<p class="read">今日までの1週間、ETH はビットコインと同じ向きに上げ、上げ幅が小さかったぶん比率が2.0%下がりました。その下げのほとんどは、外部環境でビットコインが大きく上げた12月24日の1日で生まれています。30日（集計途中）の上げはビットコインと並んだもので、はっきりしたきっかけは見当たりません。ETH 自身の需給を見ると、ETF は5営業日で小幅な流出、Coinbase Premium はマイナスが続き、建玉は少し増え、資金調達率はプラスのままです。ステーキングは、解除の待ちが115.3万 ETH、参入の待ちが5.5万 ETH まで縮みました。30日では比率が+13.7%で、ETH の強さはこちらに残っています。ETH 自身の需給の土台が変わったとは言えません。</p>
+</section>
+<footer>出典: Binance（現物・先物）、Coinbase、Farside Investors、Deribit、validatorqueue.com。日足は UTC 区切り。</footer>
+</main>
+</body>
+</html>
